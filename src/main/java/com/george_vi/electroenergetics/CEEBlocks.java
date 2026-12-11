@@ -32,6 +32,7 @@ import com.george_vi.electroenergetics.content.fuse.FuseBlockItem;
 import com.george_vi.electroenergetics.content.fuse.FuseHolderBlock;
 import com.george_vi.electroenergetics.content.gauge.ElectricGaugeBlock;
 import com.george_vi.electroenergetics.content.gauge.ElectricGaugeMovementBehaviour;
+import com.george_vi.electroenergetics.content.ground_rail.GroundRailBlock;
 import com.george_vi.electroenergetics.content.ground_rod.GroundRodBlock;
 import com.george_vi.electroenergetics.content.indicator_bulb.IndicatorBulbBlock;
 import com.george_vi.electroenergetics.content.indicator_bulb.IndicatorBulbBlockItem;
@@ -76,11 +77,14 @@ import com.tterrag.registrate.util.entry.BlockEntry;
 import net.minecraft.advancements.critereon.StatePropertiesPredicate;
 import net.minecraft.core.Direction;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.ItemTags;
 import net.minecraft.util.Mth;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.DyeColor;
 import net.minecraft.world.item.Rarity;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.storage.loot.LootPool;
@@ -230,6 +234,17 @@ public class CEEBlocks {
             .transform(pickaxeOnly())
             .item()
             .model((c, p) -> p.blockItem(c::getEntry))
+            .build()
+            .register();
+
+    public static final BlockEntry<GroundRailBlock> GROUND_RAIL = REGISTRATE.block("ground_rail", GroundRailBlock::new)
+            .initialProperties(() -> Blocks.RAIL)
+            .tag(BlockTags.RAILS)
+            .blockstate((c, p) -> {}) // static blockstate reusing the vanilla rail models, see assets/.../blockstates/ground_rail.json
+            .transform(pickaxeOnly())
+            .item()
+            .tag(ItemTags.RAILS)
+            .model((c, p) -> {}) // static item model, see assets/.../models/item/ground_rail.json
             .build()
             .register();
 

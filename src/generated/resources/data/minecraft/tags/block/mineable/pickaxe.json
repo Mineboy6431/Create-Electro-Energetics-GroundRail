@@ -94,6 +94,7 @@
     "electroenergetics:red_electric_motor",
     "electroenergetics:red_electrical_panel",
     "electroenergetics:black_electric_motor",
-    "electroenergetics:black_electrical_panel"
+    "electroenergetics:black_electrical_panel",
+    "electroenergetics:ground_rail"
   ]
 }

@@ -26,6 +26,7 @@ import com.george_vi.electroenergetics.content.frequency_meter.FrequencyMeterDev
 import com.george_vi.electroenergetics.content.fuse.FuseDevice;
 import com.george_vi.electroenergetics.content.fuse.FuseHolderDevice;
 import com.george_vi.electroenergetics.content.gauge.GaugeDevice;
+import com.george_vi.electroenergetics.content.ground_rail.GroundRailDevice;
 import com.george_vi.electroenergetics.content.ground_rod.GroundRodDevice;
 import com.george_vi.electroenergetics.content.indicator_bulb.IndicatorBulbDevice;
 import com.george_vi.electroenergetics.content.pole.ConcretePoleDevice;
@@ -127,6 +128,10 @@ public class CEESimulatedDevices {
     public static final DeferredHolder<SimulatedDeviceType<?>, SimulatedDeviceType<GroundRodDevice>> GROUND_ROD = DEVICES.register("ground",
             () -> new SimulatedDeviceType<>(CreateElectroEnergetics.rl("ground"),
                     ((type, level, pos, sd) -> new GroundRodDevice(level, pos, sd, type))));
+
+    public static final DeferredHolder<SimulatedDeviceType<?>, SimulatedDeviceType<GroundRailDevice>> GROUND_RAIL = DEVICES.register("ground_rail",
+            () -> new SimulatedDeviceType<>(CreateElectroEnergetics.rl("ground_rail"),
+                    ((type, level, pos, sd) -> new GroundRailDevice(level, pos, sd, type))));
 
     public static final DeferredHolder<SimulatedDeviceType<?>, SimulatedDeviceType<GaugeDevice>> VOLTMETER = DEVICES.register("voltmeter",
             () -> new SimulatedDeviceType<>(CreateElectroEnergetics.rl("voltmeter"),

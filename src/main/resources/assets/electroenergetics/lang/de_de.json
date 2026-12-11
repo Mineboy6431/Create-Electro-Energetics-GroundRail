@@ -59,6 +59,7 @@
   "block.electroenergetics.fuse": "Schmelzsicherung",
   "block.electroenergetics.fuse_holder": "Schmelzsicherungshalter",
   "block.electroenergetics.ground_rod": "Erdungsstab",
+  "block.electroenergetics.ground_rail": "Erdungsschiene",
   "block.electroenergetics.grounding_sign": "Erdungsschild",
   "block.electroenergetics.high_voltage_capacitor": "Hochspannungskondensator",
   "block.electroenergetics.high_voltage_sign": "Hochspannungsschild",

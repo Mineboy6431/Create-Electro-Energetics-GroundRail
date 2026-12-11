@@ -76,6 +76,7 @@ public class CEECreativeTab {
 
                         output.accept(CEEBlocks.SF6_BREAKER.asStack());
                         output.accept(CEEBlocks.GROUND_ROD.asStack());
+                        output.accept(CEEBlocks.GROUND_RAIL.asStack());
                         output.accept(CEEBlocks.RADIATOR_PANEL.asStack());
                         output.accept(CEEBlocks.TRANSFORMER_CORE.asStack());
                         output.accept(CEEBlocks.TRANSFORMER.asStack());
